@@ -1,0 +1,16 @@
+SALA_MAP = {
+    "001": {"name": "Sala Plena", "dir": "tplen"},
+    "005": {"name": "Sala Constitucional", "dir": "scon"},
+    "007": {"name": "Sala Político Administrativa", "dir": "spa"},
+    "006": {"name": "Sala Electoral", "dir": "selec"},
+    "002": {"name": "Sala de Casación Civil", "dir": "scc"},
+    "003": {"name": "Sala de Casación Penal", "dir": "scp"},
+    "004": {"name": "Sala de Casación Social", "dir": "scs"},
+    "024": {"name": "Comisión Judicial", "dir": "cj"},
+    "013": {"name": "J. de Sustanciación (Plena)", "dir": "jstplen"},
+    "008": {"name": "J. de Sustanciación (Const.)", "dir": "jscon"},
+    "009": {"name": "J. de Sustanciación (P.A.)", "dir": "jspa"},
+    "017": {"name": "J. de Sustanciación (Electoral)", "dir": "jsselec"},
+    "011": {"name": "J. de Sustanciación (Civil)", "dir": "jscc"},
+    "010": {"name": "J. de Sustanciación (Social)", "dir": "jscs"},
+}

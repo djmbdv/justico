@@ -1,0 +1,11 @@
+# Backend-specific ignores (most are now handled in root .gitignore)
+# This file was previously ignoring everything with *
+
+# Ensure we keep ignoring the local venv if it's named differently
+bin/
+lib/
+lib64/
+include/
+pyvenv.cfg
+__pycache__/
+.pytest_cache/

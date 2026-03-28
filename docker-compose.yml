@@ -1,0 +1,39 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:15
+    container_name: justico_db
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: justico
+    ports:
+      - "5444:5432"
+    volumes:
+      - ./data/postgres:/var/lib/postgresql/data
+    networks:
+      - justico_network
+
+  redis:
+    image: redis:7-alpine
+    container_name: justico_redis
+    ports:
+      - "6379:6379"
+    networks:
+      - justico_network
+
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: justico_qdrant
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+    volumes:
+      - ./data/qdrant:/qdrant/storage
+    networks:
+      - justico_network
+
+networks:
+  justico_network:
+    driver: bridge
